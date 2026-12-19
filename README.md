@@ -23,3 +23,11 @@ Independent developer building tools for AI, research and publishing.
 ### <img src="assets/shuya.svg" width="24" height="24" alt=""> [Shuya Markdown](https://github.com/yacuo/shuya-markdown) &nbsp;<img src="assets/shuya-tag.svg" alt="Markdown" height="22">
 
 用 Markdown 写文章，预览排版，一键复制到微信公众号后台。 [↗ shuya.yacuo.com](https://shuya.yacuo.com)
+
+### <img src="assets/skillkey.svg" width="24" height="24" alt=""> [SkillKey](https://github.com/yacuo/skillkey-plugin) &nbsp;<img src="assets/skillkey-tag.svg" alt="AI Skills" height="22">
+
+查找适用于 Claude Code 和 Codex 的技能，也可以在 DeepSeek Harness 侧栏搜索和预览。 [↗ skillkey.org](https://skillkey.org)
+
+### <img src="assets/base64box.svg" width="24" height="24" alt=""> [Base64Box](https://github.com/yacuo/base64box) &nbsp;<img src="assets/base64box-tag.svg" alt="Encoding" height="22">
+
+在线对文本、图片和文件进行 Base64 编解码，或按需安装 TypeScript 编解码包。 [↗ base64box.com](https://base64box.com)

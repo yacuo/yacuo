@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Base64Box">
+  <defs>
+    <linearGradient id="brand-mark" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff5a2b"/>
+      <stop offset="1" stop-color="#ff9a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#brand-mark)"/>
+  <g transform="translate(32 32) scale(1.25) translate(-32 -32)">
+    <path d="M32 13.6 49.4 23.9 32 34.2 14.6 23.9Z" fill="#fff" opacity="0.95"/>
+    <path d="M14.6 27.2 30 36.1V50L14.6 41.1Z" fill="#fff" opacity="0.72"/>
+    <path d="M49.4 27.2 34 36.1V50l15.4-8.9Z" fill="#fff" opacity="0.5"/>
+  </g>
+</svg>
