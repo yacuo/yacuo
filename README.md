@@ -4,7 +4,8 @@
 
 Independent developer building tools for AI, research and publishing.
 
-<img src="assets/typescript.svg" alt="TypeScript" height="22"> <img src="assets/react.svg" alt="React" height="22"> <img src="assets/astro.svg" alt="Astro" height="22"> <img src="assets/node.svg" alt="Node.js" height="22"> <img src="assets/cloudflare.svg" alt="Cloudflare" height="22">
+<img src="assets/typescript.svg" alt="TypeScript" height="22"> <img src="assets/rust.svg" alt="Rust" height="22"> <img src="assets/tauri.svg" alt="Tauri" height="22"> <img src="assets/node.svg" alt="Node.js" height="22"> <img src="assets/react.svg" alt="React" height="22"> <img src="assets/astro.svg" alt="Astro" height="22"><br>
+<img src="assets/wasm.svg" alt="WebAssembly" height="22"> <img src="assets/workers.svg" alt="Web Workers" height="22"> <img src="assets/indexeddb.svg" alt="IndexedDB" height="22"> <img src="assets/playwright.svg" alt="Playwright" height="22"> <img src="assets/cloudflare.svg" alt="Cloudflare Workers" height="22">
 
 ## Featured projects · 代表作品
 
